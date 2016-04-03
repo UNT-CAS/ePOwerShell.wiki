@@ -6,7 +6,7 @@ There are three ways to instantiate this class. All three ways assume that you'v
 
 # No Arguments
 
-The *no arguments* method assumes that you have a [settings.json]()
+The *no arguments* method assumes that you have a [settings.json](settings.json)
 
 ```powershell
 $ePO = [ePO]::new()
