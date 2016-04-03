@@ -2,7 +2,7 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 # Parameters
 
-# SearchText
+## SearchText
 
 `[string]`: The string to search for. This may be all or part of a Computer Name.
 
