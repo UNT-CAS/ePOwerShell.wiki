@@ -1,6 +1,10 @@
-The request method allows you to specify any request and parameters to the API.  All other API methods use this method.
+The request method allows you to specify any request and parameters to the API.  All other API methods use this method. Refer to [McAfee's Knowledge Center](https://kc.mcafee.com) for an [explanation of the ePO Web API and where to find Web API documentation](https://kc.mcafee.com/corporate/index?page=content&id=KB81322). Here's the [ePolicy Orchestrator 5.1 Web API Scripting Guide](https://kc.mcafee.com/corporate/index?page=content&id=PD24810).
 
-This method returns a `PSCustomObject`.
+# Returns
+
+`[PSCustomObject]` with the results of the query.
+
+Will throw an `[ePO.API]` error if there are issues with the query.
 
 # Examples
 
