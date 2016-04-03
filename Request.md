@@ -4,7 +4,7 @@ This method returns a `PSCustomObject`.
 
 # Examples
 
-See [Instantiation](Instantiation) to learn how to set the `$ePO` variable.
+See [Instantiation](Instantiation) to learn how to create the `$ePO` object.
 
 ## Core.Help
 
