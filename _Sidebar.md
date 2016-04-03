@@ -1,3 +1,3 @@
-[CoreHelp](CoreHelp)
-[SystemFind](SystemFind)
-[SystemFindComputerName](SystemFindComputerName)
+- [CoreHelp](CoreHelp)
+- [SystemFind](SystemFind)
+- [SystemFindComputerName](SystemFindComputerName)
