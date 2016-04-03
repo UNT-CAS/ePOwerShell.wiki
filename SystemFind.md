@@ -1,5 +1,11 @@
 This method just simplifies calling of `system.find` via the [Request](Request) method. Refer to [McAfee's Knowledge Center](https://kc.mcafee.com) for an [explanation of the ePO Web API and where to find Web API documentation](https://kc.mcafee.com/corporate/index?page=content&id=KB81322).
 
+# Parameters
+
+# SearchText
+
+`[string]`: The string to search for. This may be all or part of a Computer Name.
+
 # Returns
 
 Objects where the `EPOComputerProperties.ComputerName` matches ***any part*** of the supplied string.
