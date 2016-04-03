@@ -2,7 +2,7 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 # Parameters
 
-# ComputerName
+## ComputerName
 
 `[string]`: The exact name of the computer that you're looking for.
 
