@@ -2,6 +2,8 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 # Returns
 
+Objects where the `EPOComputerProperties.ComputerName` matches ***any part*** of the supplied string.
+
 `[PSCustomObject]` from the [Request](Request) method.
 
 # Example
@@ -11,3 +13,5 @@ See [Instantiation](Instantiation) to learn how to create the `$ePO` object.
 ```powershell
 $ePO.SystemFind()
 ```
+
+If `$env:ComputerName` is `Comp001` then this will return ePO computers such as: `Comp001`, `Comp0010`, `MyComp001`, `MyComp0010`, etc.
