@@ -14,4 +14,4 @@ See [Instantiation](Instantiation) to learn how to create the `$ePO` object.
 $ePO.SystemFindComputerName($env:ComputerName)
 ```
 
-If `$env:ComputerName` is `Comp001` then this only return ePO computers with that exact name.
+If `$env:ComputerName` is `Comp001` then this will *only* return ePO computers with that *exact name*.
