@@ -34,7 +34,7 @@ if (Test-Path $x86) {
     Throw [System.Management.Automation.ItemNotFoundException] 'AgentGUID not found!'
 }
 
-$ePO.SystemFindAgentGUID ($AgentGUID )
+$ePO.SystemFindAgentGUID($AgentGUID)
 ```
 
 This will *only* return computer object from the ePO API for the current computer.
