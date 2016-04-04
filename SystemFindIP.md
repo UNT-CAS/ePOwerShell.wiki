@@ -22,7 +22,7 @@ See [Instantiation](Instantiation) to learn how to create the `$ePO` object.
 
 ```powershell
 $IPAddress = (Get-NetIPAddress -AddressFamily 'IPv4')[0].IPAddress
-$ePO.SystemFindComputerName($IPAddress)
+$ePO.SystemFindIP($IPAddress)
 ```
 
 This will *only* return ePO computers with that *exact IP address*.
@@ -30,7 +30,7 @@ This will *only* return ePO computers with that *exact IP address*.
 ## With Wildcard
 
 ```powershell
-$ePO.SystemFindComputerName('192.168.*')
+$ePO.SystemFindIP('192.168.*')
 ```
 
 Will return computers with `192.168` in the first two octets; like this: `192.168.1.1`, `192.168.154.1`, `192.168.67.254`, `192.168.254.254`, etc.
