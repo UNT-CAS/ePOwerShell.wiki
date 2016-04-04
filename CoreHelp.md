@@ -12,7 +12,7 @@ The results from this method call will vary depending on the permissions of the 
 
 `[PSCustomObject]` from the [Request](Request) method.
 
-# Example
+# Examples
 
 See [Instantiation](Instantiation) to learn how to create the `$ePO` object.
 
