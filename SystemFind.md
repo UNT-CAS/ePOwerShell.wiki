@@ -6,6 +6,8 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 `[string]`: The string to search for. This may be all or part of a Computer Name.
 
+***Note:*** *It'll find systems in the ePO tree by name, IP address, MAC address, user name, AgentGUID, or tag.*
+
 # Returns
 
 Objects where the `EPOComputerProperties.ComputerName` matches ***any part*** of the supplied string.
