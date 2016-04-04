@@ -6,7 +6,7 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 `[string]`: The IP address of the computer that you're looking for. Evaluated with [-ilike](https://technet.microsoft.com/en-us/library/hh847759.aspx); so asterisks are wildcards.
 
-Examples: `Comp001`, `Comp*`
+Examples: `192.168.1.1`, `192.168.*`
 
 # Returns
 
