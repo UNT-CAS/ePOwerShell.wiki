@@ -4,7 +4,7 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 ## SearchText
 
-`[string]`: The string to search for. This may be all or part of a computer name, IP address, MAC address, username, AgentGUID, or tag.*
+`[string]`: The string to search for. This may be all or part of a computer name, IP address, MAC address, username, AgentGUID, or tag.
 
 # Returns
 
