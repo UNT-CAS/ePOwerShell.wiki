@@ -4,13 +4,11 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 ## SearchText
 
-`[string]`: The string to search for. This may be all or part of a Computer Name.
-
-***Note:*** *It'll find systems in the ePO tree by name, IP address, MAC address, user name, AgentGUID, or tag.*
+`[string]`: The string to search for. This may be all or part of a computer name, IP address, MAC address, username, AgentGUID, or tag.*
 
 # Returns
 
-Objects where ***any part*** of the supplied string is found in then ComputerName, IP address, MAC address, username, AgentGUID, or tag.
+Objects where ***any part*** of the supplied string is found in then computer name, IP address, MAC address, username, AgentGUID, or tag.
 
 `[PSCustomObject]` from the [Request](Request) method.
 
