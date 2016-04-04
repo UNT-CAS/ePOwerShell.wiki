@@ -8,6 +8,8 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 Examples: `A1234567-B123-C123-D123-EF1234567890`, `A1234567-*`
 
+***Note:*** *I'm not sure how useful a wildcard search is on the AgentGUID, but who am I to put limitation on you?*
+
 # Returns
 
 Only objects where the `EPOLeafNode.AgentGUID` ***matches*** the supplied string. This should only be one object unless you're using a wildcard.
@@ -43,4 +45,4 @@ This will *only* return computer object from the ePO API for the current compute
 $ePO.SystemFindAgentGUID('A1234567-*')
 ```
 
-Will return computers whose AgentGUID begins with `A1234567-`; like this: `192.168.1.1`, `192.168.154.1`, `192.168.67.254`, `192.168.254.254`, etc.
+Will return computers whose AgentGUID begins with `A1234567-`; like this: `A1234567-B123-C123-D123-EF1234567890`, `A1234567-BBBB-CCCC-DDDD-EF1234567890`, etc.
