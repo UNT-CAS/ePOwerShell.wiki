@@ -10,7 +10,7 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 # Returns
 
-Objects where the `EPOComputerProperties.ComputerName` matches ***any part*** of the supplied string.
+Objects where ***any part*** of the supplied string is found in then ComputerName, IP address, MAC address, username, AgentGUID, or tag.
 
 `[PSCustomObject]` from the [Request](Request) method.
 
