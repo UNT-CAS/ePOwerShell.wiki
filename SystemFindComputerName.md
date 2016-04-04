@@ -4,7 +4,9 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 ## ComputerName
 
-`[string]`: The exact name of the computer that you're looking for.
+`[string]`: The name of the computer that you're looking for. Evaluated with [-ilike](https://technet.microsoft.com/en-us/library/hh847759.aspx); so asterisks are wildcards.
+
+Examples: `Comp001`, `Comp*`
 
 # Returns
 
@@ -12,12 +14,22 @@ Only objects where the `EPOComputerProperties.ComputerName` ***exactly matches**
 
 `[PSCustomObject]` from the [Request](Request) method.
 
-# Example
+# Examples
 
 See [Instantiation](Instantiation) to learn how to create the `$ePO` object.
+
+## Without Wildcard
 
 ```powershell
 $ePO.SystemFindComputerName($env:ComputerName)
 ```
 
 If `$env:ComputerName` is `Comp001` then this will *only* return ePO computers with that *exact name*.
+
+## With Wildcard
+
+```powershell
+$ePO.SystemFindComputerName('Comp*')
+```
+
+Will return computers named like this: `Comp`, `Comp001`, `Comp002`, `Computer001`, etc.
