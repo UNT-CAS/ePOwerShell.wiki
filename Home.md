@@ -10,7 +10,7 @@ Make sure `ePOwerShell.ps1` is imported:
 . .\ePOwerShell.ps1
 ```
 
-Then, let's instantiate the ePO class on `$ePO`:
+Then, create a [settings.json](settings.json). Next, let's instantiate the ePO class on `$ePO`:
 
 ```powershell
 $ePO = [ePO]::new()
