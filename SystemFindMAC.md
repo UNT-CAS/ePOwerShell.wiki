@@ -6,7 +6,7 @@ This method just simplifies calling of `system.find` via the [Request](Request) 
 
 `[string]`: The MAC address of the computer that you're looking for. Evaluated with [-ilike](https://technet.microsoft.com/en-us/library/hh847759.aspx); so asterisks are wildcards.
 
-The MAC Address in ePO doesn't contain any symbols. This function will strip out `:` and `-` for you. *You're welcome!*
+The MAC Address in ePO doesn't contain any symbols. This method will strip out `:` and `-` for you. *You're welcome!*
 
 Examples: `A1B2C3D4E5F6`, `A1:B2:C3:D4:E5:F6`, `A1-B2-C3-D4-E5-F6`, `A1B2C3*`, `A1:B2:C3:*`, `A1-B2-C3:*`
 
