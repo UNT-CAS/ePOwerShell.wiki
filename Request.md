@@ -29,7 +29,8 @@ Alternatively, use [SystemFind](SystemFind).
 ## System.Find Exact ComputerName
 
 ```powershell
-$ePO.SystemFind($env:ComputerName) | ?{ $_.'EPOComputerProperties.ComputerName' -eq $env:ComputerName }
+$ePO.SystemFind($env:ComputerName) | 
+    ?{ $_.'EPOComputerProperties.ComputerName' -eq $env:ComputerName }
 ```
 
 Alternatively, use [SystemFindComputerName](SystemFindComputerName).
