@@ -4,10 +4,19 @@ If you've got a script that's using this, feel free to use a `settings.json` fil
 
 # Quick Start
 
+Make sure `ePOwerShell.ps1` is imported:
+
 ```powershell
 . .\ePOwerShell.ps1
+```
+
+Then, let's instantiate the ePO class on `$ePO`:
+
+```powershell
 $ePO = [ePO]::new()
 ```
+
+***Note:*** *this instantiation used [no arguments](Instantiation#no-arguments). [No argument instantiation](Instantiation#no-arguments) requires a [settings.json](settings.json) to be created first. Otherwise, use can use [three argument instantiation](Instantiation#three-arguments).*
 
 Now you can do something, like search for your current computer in ePO:
 
