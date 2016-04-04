@@ -28,5 +28,6 @@ The *three arguments* method allows you to specify your server, username, and pa
 $server = 'https://epo.example.com:8443'
 $username = 'jdoe'
 $password = '4TMmslJDWfRTKRSi2!%dJQ!1g&s5ss'
+
 $ePO = [ePO]::new($server, $username, $password)
 ```
