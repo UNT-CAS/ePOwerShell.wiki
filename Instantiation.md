@@ -25,5 +25,8 @@ $ePO = [ePO]::new('C:\Temp\my_settings.json')
 The *three arguments* method allows you to specify your server, username, and password.
 
 ```powershell
-$ePO = [ePO]::new('https://epo.example.com:8443', 'jdoe', '4TMmslJDWfRTKRSi2!%dJQ!1g&s5ss')
+$server = 'https://epo.example.com:8443'
+$username = 'jdoe'
+$password = '4TMmslJDWfRTKRSi2!%dJQ!1g&s5ss'
+$ePO = [ePO]::new($server, $username, $password)
 ```
