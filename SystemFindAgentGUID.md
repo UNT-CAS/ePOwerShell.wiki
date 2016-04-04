@@ -37,7 +37,7 @@ if (Test-Path $x86) {
 $ePO.SystemFindAgentGUID($AgentGUID)
 ```
 
-This will *only* return computer object from the ePO API for the current computer.
+This will *only* return the computer object from the ePO API for the current computer.
 
 ## With Wildcard
 
