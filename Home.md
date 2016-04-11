@@ -16,7 +16,7 @@ Then, create a [settings.json](settings.json). Next, let's instantiate the ePO c
 $ePO = [ePO]::new()
 ```
 
-***Note:*** *this instantiation used [no arguments](Instantiation#no-arguments). [No argument instantiation](Instantiation#no-arguments) requires a [settings.json](settings.json) to be created first. Otherwise, use can use [three argument instantiation](Instantiation#three-arguments).*
+***Note:*** *this instantiation used [no arguments](Instantiation#no-arguments). [No argument instantiation](Instantiation#no-arguments) requires a [settings.json](settings.json) to be created first. Otherwise, you can use [three argument instantiation](Instantiation#three-arguments).*
 
 Now you can do something, like search for your current computer in ePO:
 
