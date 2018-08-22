@@ -1,25 +1,37 @@
-This [PowerShell Class](https://technet.microsoft.com/en-us/library/dn820211.aspx) allows you to easily connect to and work with your McAfee ePO Server in **PowerShell 5.0+**.
+## Requirements
 
-If you've got a script that's using this, feel free to use a `settings.json` file to store your ePO settings. You can use the [settings_SAMPLE.json](settings_SAMPLE.json) as a guide.
+| Requirement | Version|
+|-------------|--------|
+| [McAfee ePolicy Orchestrator (ePO)](https://www.mcafee.com/enterprise/en-us/products/epolicy-orchestrator.html) | 5.3+ |
+| PowerShell  | 5.0+   |
 
-# Quick Start
+## Purpose
 
-Make sure `ePOwerShell.ps1` is imported:
+In order to easily manage and query systems through McAfee's ePO services, we needed to create a way of utilizing the existing built in services. Since that requires formulating unique URLs for each function, we've created functions that assist.
 
-```powershell
-. .\ePOwerShell.ps1
-```
+## Quick Setup
 
-Then, create a [settings.json](settings.json). Next, let's instantiate the ePO class on `$ePO`:
-
-```powershell
-$ePO = [ePO]::new()
-```
-
-***Note:*** *this instantiation used [no arguments](Instantiation#no-arguments). [No argument instantiation](Instantiation#no-arguments) requires a [settings.json](settings.json) to be created first. Otherwise, you can use [three argument instantiation](Instantiation#three-arguments).*
-
-Now you can do something, like search for your current computer in ePO:
+1. Import the ePOwerShell module
+2. Set your server settings
+3. Run your commands
 
 ```powershell
-$ePO.SystemFind($env:ComputerName)
+Install-Module ePOwerShell
+Import-Module ePOwerShell
+
+$ePOwerShellServer = @{
+    Server = 'your-epo-server.domain.com'
+    Port = 1234
+    Credentials = (Get-Credential)
+}
+
+Set-ePOwerShellServer @ePOwershellServer
 ```
+
+## Help
+
+ePOwerShell is built to work along side of McAfee's ePO.
+
+If you are experiencing an issue with the code, please check the [Issues](../issues) first, to see if the issue is already known. If not, submit a *New Issue*.
+
+All of the docs are not linked from this page, check out the [Pages](pages) tab for a list of all of the pages and see if you can find a solution in there!
