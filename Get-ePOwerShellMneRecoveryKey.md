@@ -1,6 +1,6 @@
 ## Alias
 
-`Find-ePOMneRecoveryKey`
+`Get-ePOMneRecoveryKey`
 
 ## Available Parameters
 
