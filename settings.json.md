@@ -1,1 +1,0 @@
-You can store your API settings in a JSON file for convenience. See the [settings_SAMPLE.json](https://github.com/Vertigion/ePOwerShell/blob/master/settings_SAMPLE.json) as a demo. By default, this file should be named `settings.json`. See [Instantiation](Instantiation) for more information.
