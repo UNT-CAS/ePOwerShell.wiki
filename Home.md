@@ -34,4 +34,4 @@ ePOwerShell is built to work along side of McAfee's ePO.
 
 If you are experiencing an issue with the code, please check the [Issues](../issues) first, to see if the issue is already known. If not, submit a *New Issue*.
 
-All of the docs are not linked from this page, check out the [Pages](pages) tab for a list of all of the pages and see if you can find a solution in there!
+All of the docs are not linked from this page, check out all of the additional pages to see if you can find a solution in there!
