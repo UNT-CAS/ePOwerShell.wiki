@@ -28,6 +28,8 @@ True
 PS> Set-ePOwerShellServer
 ```
 
+*Note: JSON file configuration described in [Local Settings](Local-Settings)*
+
 ### Example 2 - Set the required ePO settings by passing in the parameters manually
 
 ```powershell
