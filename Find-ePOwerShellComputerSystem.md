@@ -53,7 +53,7 @@ PS> Find-ePOwerShellComputerSystem -Tag 'Workstation'
 ### Example 6 - Find computer based off the logged in username
 
 ```powershell
-PS> Find-ePOwerShellComputerSystem -Username '$env:Username'
+PS> Find-ePOwerShellComputerSystem -Username $env:Username
 ```
 
 ### Example 7 - Find all computers in ePO
