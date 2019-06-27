@@ -20,7 +20,7 @@ Install-Module ePOwerShell
 Import-Module ePOwerShell
 
 $ePOwerShellServer = @{
-    Server = 'your-epo-server.domain.com'
+    Server = 'https://your-epo-server.domain.com'
     Port = 1234
     Credentials = (Get-Credential)
 }
