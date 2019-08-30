@@ -25,7 +25,7 @@ $ePOwerShellServer = @{
     Credentials = (Get-Credential)
 }
 
-Set-ePOwerShellServer @ePOwershellServer
+Set-ePOConfig @ePOwershellServer
 ```
 
 ## Help
