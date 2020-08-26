@@ -33,11 +33,20 @@ policy updates.
 ## EXAMPLES
 
 ### Example 1
+
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:\> Invoke-ePOWakeUpAgent -ComputerName $ComputerName
 ```
 
-{{ Add example description here }}
+Wake up a computer.
+
+### Example 2
+
+```powershell
+PS C:\> @('Computer1', 'Computer2') | Invoke-ePOWakeUpAgent
+```
+
+Wake up a list of computers.
 
 ## PARAMETERS
 
